@@ -1,0 +1,13 @@
+{
+  "name": "smart-rti",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SMART RTI – AI-Powered RTI Application Assistant (React + Node.js + MongoDB + Provider-Independent LLM)",
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "start": "npm --prefix server start",
+    "build": "npm --prefix client run build",
+    "test": "npm --prefix server test",
+    "install:all": "npm --prefix server install && npm --prefix client install"
+  }
+}
